@@ -1,0 +1,24 @@
+.view-activities {
+  position: relative;
+}
+
+.activity-dot {
+  top: 1.5rem;
+  z-index: 10;
+}
+
+.view-activity-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.view-activity-card:hover {
+  transform: translateX(4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary-light);
+}
+
+@media (max-width: 640px) {
+  .hero-overlay h1 {
+    font-size: 2rem;
+  }
+}

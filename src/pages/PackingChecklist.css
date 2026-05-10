@@ -1,0 +1,13 @@
+.checklist-category-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.add-category-btn {
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.add-category-btn:hover {
+  background-color: rgba(0, 95, 115, 0.02);
+}

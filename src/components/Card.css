@@ -1,0 +1,30 @@
+.traveloop-card {
+  background-color: var(--surface);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+  overflow: hidden;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.traveloop-card[role="button"] {
+  cursor: pointer;
+}
+
+/* Padding variants */
+.card-pad-none {
+  padding: 0;
+}
+.card-pad-sm {
+  padding: 1rem;
+}
+.card-pad-md {
+  padding: 1.5rem;
+}
+.card-pad-lg {
+  padding: 2rem;
+}

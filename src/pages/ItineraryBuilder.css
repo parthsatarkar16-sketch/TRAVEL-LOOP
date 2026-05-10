@@ -1,0 +1,74 @@
+.builder-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 1024px) {
+  .builder-layout {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+.day-badge {
+  background-color: var(--primary);
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-full);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.day-section {
+  position: relative;
+}
+
+/* Vertical timeline line */
+.day-section::before {
+  content: '';
+  position: absolute;
+  left: 2rem;
+  top: 3.5rem;
+  bottom: 0;
+  width: 2px;
+  background-color: #e2e8f0;
+  z-index: -1;
+}
+
+.activity-card {
+  position: relative;
+  background-color: white;
+  margin-left: 1rem;
+}
+
+.cursor-move {
+  cursor: grab;
+}
+
+.cursor-move:active {
+  cursor: grabbing;
+}
+
+.drag-handle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sticky-sidebar {
+  position: sticky;
+  top: 6rem;
+}
+
+.saved-place-item:hover {
+  border-color: var(--primary-light);
+  background-color: rgba(10, 147, 150, 0.05);
+}
+
+@media (max-width: 768px) {
+  .builder-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+}

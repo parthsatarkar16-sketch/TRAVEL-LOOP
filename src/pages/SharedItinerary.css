@@ -1,0 +1,4 @@
+/* Shared Itinerary specific styles using tailwind utility classes heavily in JSX */
+.shared-itinerary-page {
+  /* Override default padding from page-wrapper if needed */
+}

@@ -1,0 +1,44 @@
+.create-trip-container {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.form-section {
+  margin-bottom: 2rem;
+}
+
+.form-section h3 {
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+  color: var(--primary);
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 0.5rem;
+}
+
+.destination-row {
+  position: relative;
+}
+
+.destination-row .input-container {
+  margin-bottom: 0;
+  flex: 1;
+}
+
+.remove-btn {
+  color: #a0aec0;
+  padding: 0.5rem;
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+}
+
+.remove-btn:hover {
+  color: #e53e3e;
+  background-color: rgba(229, 62, 62, 0.1);
+}
+
+@media (max-width: 640px) {
+  .form-row.grid-cols-2 {
+    grid-template-columns: 1fr;
+  }
+}
